@@ -1,0 +1,11 @@
+Name,Amount,Category,Date
+S001,John Doe,V001,500.0,Fuel,2026-03-31
+S002,Jane Smith,V002,80.0,Food,2026-03-31
+S003,Emmanuel Amoah,V003,1200.0,Repairs,2026-03-31
+S001,John Doe,V001,200.0,Tolls,2026-03-31
+S002,Jane Smith,V002,150.0,Transport,2026-03-31
+S004,Kojo Mensah,V004,450.0,Fuel,2026-03-31
+S005,Ama Serwaa,V005,300.0,Transport,2026-03-31
+S006,Ama Serwaa,V006,300.0,Transport,2026-03-31
+S007,Kwesi Adjei,V007,50.0,Food,2026-03-31
+S001,John Doe,V001,100.0,Food,2026-06-02
